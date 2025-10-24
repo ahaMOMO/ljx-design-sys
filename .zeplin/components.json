@@ -1,0 +1,25 @@
+{
+  "plugins": [
+    {
+      "name": "zeplin-cli-connect-plugin-vue"
+    }
+  ],
+  "projects": [
+    "68366efaeeb055688763f81c"
+  ],
+  "components": [
+    {
+      "path": "src\\components\\Button.vue",
+      "zeplinIds": [
+        "68366f4d6f415e03465cb886",
+        "68fadd8088a27119b2d64a47"
+      ]
+    }
+  ],
+  "github": {
+    "repository": "ahaMOMO/ljx-design-sys"
+  },
+  "styleguides": [
+    "68fadd789e1171ab6b23369b"
+  ]
+}

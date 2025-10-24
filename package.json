@@ -6,7 +6,9 @@
   "scripts": {
     "dev": "vite",
     "build": "vue-tsc -b && vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "zeplin-connect": "zeplin connect",
+    "zeplin-connect-dev-mode": "zeplin connect --dev"
   },
   "dependencies": {
     "vue": "^3.5.22"
@@ -15,9 +17,11 @@
     "@types/node": "^24.6.0",
     "@vitejs/plugin-vue": "^6.0.1",
     "@vue/tsconfig": "^0.8.1",
+    "@zeplin/cli": "^2.1.1",
     "typescript": "~5.9.3",
     "vite": "npm:rolldown-vite@7.1.14",
-    "vue-tsc": "^3.1.0"
+    "vue-tsc": "^3.1.0",
+    "zeplin-cli-connect-plugin-vue": "^1.1.0"
   },
   "overrides": {
     "vite": "npm:rolldown-vite@7.1.14"
