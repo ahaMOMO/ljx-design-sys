@@ -4,8 +4,8 @@
 <script setup lang="ts">
 const props = defineProps({
   iconStart: {
-    type: Boolean,
-    default: false,
+    type: String,
+    default: '',
   },
   color: {
     type: String,
