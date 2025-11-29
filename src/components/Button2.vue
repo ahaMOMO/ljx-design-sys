@@ -3,6 +3,10 @@
 </template>
 <script setup lang="ts">
 const props = defineProps({
+  iconStart: {
+    type: Boolean,
+    default: false,
+  },
   color: {
     type: String,
     default: 'red',
@@ -14,6 +18,10 @@ const props = defineProps({
   type: {
     type: String,
     default: 'default',
+  },
+  padding: {
+    type: Number,
+    default: 8,
   },
 });
 </script>
